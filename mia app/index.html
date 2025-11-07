@@ -8344,13 +8344,13 @@ async function handleLocalAI(userMsg, chat, robot) {
     loadingDiv.className = 'tiny';
     loadingDiv.style.marginBottom = '6px';
     loadingDiv.innerHTML = '<strong>🧠 AI Locale:</strong> <em>Caricamento modello (solo la prima volta)...</em>';
-    chat.appendChild(loadingDiv); */
+    chat.appendChild(loadingDiv); 
     chat.scrollTop = chat.scrollHeight;
     
     if (!localAI) await initLocalAI();
     
     if (!localAI) {
-     /* chat.removeChild(loadingDiv); 
+      chat.removeChild(loadingDiv); 
       chat.innerHTML += `<div class="tiny alert">⚠️ AI locale non disponibile. Uso assistente base.</div>`;
       handleBasicAssist(userMsg, chat, robot);
       return;
