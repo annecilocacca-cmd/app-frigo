@@ -3951,9 +3951,9 @@ body:not(:has(#interactive-overlay.active)) .interactive-tooltip {
 // ========================================
 
 // Registra service worker
-if ('serviceWorker' in navigator) {
+//if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/service-worker.js')
+    // navigator.serviceWorker.register('service-worker.js')
       .then(registration => {
         console.log('✅ Service Worker registrato:', registration.scope);
         
@@ -7419,8 +7419,8 @@ window.addEventListener('load', () => {
   }, 3000); // piccolo ritardo per garantire che il toast sia pronto
 });
 
- if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('/service-worker.js')
+// if ('serviceWorker' in navigator) {
+  // navigator.serviceWorker.register('service-worker.js')
     .then(reg => {
       console.log('✅ Service Worker registrato');
 
@@ -8340,17 +8340,17 @@ async function initLocalAI() {
 // Usa AI locale per rispondere
 async function handleLocalAI(userMsg, chat, robot) {
   try {
-    const loadingDiv = document.createElement('div');
+   /* const loadingDiv = document.createElement('div');
     loadingDiv.className = 'tiny';
     loadingDiv.style.marginBottom = '6px';
     loadingDiv.innerHTML = '<strong>🧠 AI Locale:</strong> <em>Caricamento modello (solo la prima volta)...</em>';
-    chat.appendChild(loadingDiv);
+    chat.appendChild(loadingDiv); 
     chat.scrollTop = chat.scrollHeight;
     
     if (!localAI) await initLocalAI();
     
     if (!localAI) {
-      chat.removeChild(loadingDiv);
+      chat.removeChild(loadingDiv); 
       chat.innerHTML += `<div class="tiny alert">⚠️ AI locale non disponibile. Uso assistente base.</div>`;
       handleBasicAssist(userMsg, chat, robot);
       return;
@@ -8368,7 +8368,7 @@ async function handleLocalAI(userMsg, chat, robot) {
     
     let aiResponse = result[0].generated_text.replace(prompt, '').trim();
     
-    chat.removeChild(loadingDiv);
+    chat.removeChild(loadingDiv); */
     
     chat.innerHTML += `<div class="tiny" style="margin-bottom:6px;background:var(--input-bg);padding:8px;border-radius:8px;border-left:3px solid var(--accent)">
       <strong>🧠 AI Locale:</strong> ${aiResponse}
