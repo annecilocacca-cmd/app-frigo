@@ -3953,7 +3953,7 @@ body:not(:has(#interactive-overlay.active)) .interactive-tooltip {
 // Registra service worker
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/service-worker.js')
+    navigator.serviceWorker.register('service-worker.js')
       .then(registration => {
         console.log('✅ Service Worker registrato:', registration.scope);
         
@@ -7420,7 +7420,7 @@ window.addEventListener('load', () => {
 });
 
  if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('/service-worker.js')
+  navigator.serviceWorker.register('service-worker.js')
     .then(reg => {
       console.log('✅ Service Worker registrato');
 
